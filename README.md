@@ -87,10 +87,10 @@ El recuadro lateral enlaza con un tutor de IA que guía con preguntas, sin redac
 
 ## Datos y privacidad
 
-El trabajo se guarda únicamente en el navegador del dispositivo (almacenamiento local), de forma automática. Si cambias de dispositivo o borras los datos del navegador, se pierde. Descarga el texto final en .txt antes de terminar.
+El trabajo se guarda únicamente en el navegador del dispositivo (almacenamiento local). Si cambias de dispositivo o borras los datos del navegador, se pierde. El botón «Descargar.txt» de la barra inferior guarda en tu dispositivo el texto tal como está en ese momento, en cualquier paso. Si usas un equipo compartido, borra el archivo y pulsa «Empezar de nuevo» al terminar. En algunos navegadores de móvil la descarga puede abrirse en una pestaña; en ese caso, usa el botón de compartir para guardarla o usa «Copiar» en el paso 6.
 
 ## Estado
-Versión en pruebas. Pendientes: lector de pantalla, zoom 200 %, daltonismo y verificación de referencias de algunos modelos.
+Versión en pruebas. Pendientes: lector de pantalla, zoom 200 % y daltonismo.
 
 ## Licencia y créditos
 Código bajo GNU AGPL v3 (LICENSE). Algunos de los modelos de apoyo se han adaptado de artículos de El País con fines docentes, conforme al art. 32 de la LPI. Autor: Joaquín Mesa.
