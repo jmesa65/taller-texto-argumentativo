@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Si usas este software, cítalo como se indica."
+title: "Taller del texto argumentativo"
+type: software
+authors:
+  - family-names: "Mesa Sánchez"
+    given-names: "Joaquín"
+    orcid: "https://orcid.org/0009-0004-7836-3503"
+    affiliation: "Instituto Provincial de Educación Permanente (Andalucía)"
+license: AGPL-3.0-only
+repository-code: "https://github.com/jmesa65/taller-texto-argumentativo"
+url: "https://jmesa65.github.io/taller-texto-argumentativo/"
+version: "1.0.0"
+date-released: "2026-12-26"
+keywords:
+  - texto argumentativo
+  - escritura
+  - Bachillerato
