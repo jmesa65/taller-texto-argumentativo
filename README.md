@@ -1,5 +1,6 @@
 # Taller del texto argumentativo 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25662499.svg)](https://doi.org/10.5281/zenodo.25662499)
+
 Aplicación web educativa para guiar, paso a paso, la escritura de un texto argumentativo de 200 a 250 palabras. Está pensada para alumnado de Bachillerato, pero puede usarse en otros contextos.
 
 **Uso en línea:** https://jmesa65.github.io/taller-texto-argumentativo/
